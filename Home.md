@@ -7,5 +7,5 @@
 All proxy clients implements interface IProxy
 
 See also:
-* **Docs**
+* [**Docs**](https://github.com/extremecodetv/SocksSharp/wiki/Docs)
 * [**Examples**](https://github.com/extremecodetv/SocksSharp/wiki/Examples)
